@@ -1,0 +1,12 @@
+{
+  "name": "margingate-audit-verifier",
+  "version": "1.0.0",
+  "description": "Check a MarginGate audit chain export yourself: recomputes every SHA-256 hash, no dependencies.",
+  "type": "module",
+  "bin": { "margingate-verify": "verify.mjs" },
+  "files": ["verify.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT",
+  "private": true
+}
