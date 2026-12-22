@@ -6,7 +6,7 @@
   "bin": { "margingate-verify": "verify.mjs" },
   "files": ["verify.mjs"],
   "engines": { "node": ">=18" },
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test test/verify.test.mjs" },
   "license": "MIT",
   "private": true
 }

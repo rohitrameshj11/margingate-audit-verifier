@@ -63,7 +63,7 @@ text exactly as exported; the fields are only read for the summary.
 ## Tests
 
 ```sh
-node --test test/
+node --test test/verify.test.mjs
 ```
 
 ## Licence
